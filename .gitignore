@@ -1,0 +1,8 @@
+# 构建产物
+*.elc
+dev/out/
+dev/*.png
+.workbuddy/
+.Trash-0/
+dev/x11/*.png
+dev/x11/*.log
